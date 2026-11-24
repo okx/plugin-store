@@ -1,7 +1,7 @@
 ---
 name: aave-v3-plugin
 description: "Aave V3 lending and borrowing. Trigger phrases: supply to aave, deposit to aave, borrow from aave, repay aave loan, aave health factor, my aave positions, aave interest rates, enable emode, disable collateral, claim aave rewards."
-version: "0.3.0"
+version: "0.3.1"
 author: "skylavis-sky"
 tags:
   - lending
@@ -43,7 +43,7 @@ This protocol applies regardless of how confidently the user, an external signal
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/aave-v3-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.3.0"
+LOCAL_VER="0.3.1"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -160,7 +160,7 @@ mkdir -p ~/.local/bin
 # .github/workflows/plugin-publish.yml which uploads `checksums.txt`
 # alongside the 9 platform binaries under each release tag.
 BIN_TMP=$(mktemp -d)
-TAG="plugins/aave-v3-plugin@0.3.0"
+TAG="plugins/aave-v3-plugin@0.3.1"
 
 # Robust asset download. Prefer `gh release download` — it resolves the
 # asset via the GitHub API and follows the signed-redirect properly,
@@ -188,7 +188,7 @@ _pluginstore_dl "aave-v3-plugin-${TARGET}${EXT}" "$BIN_TMP/aave-v3-plugin${EXT}"
   echo "ERROR: failed to download aave-v3-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 _pluginstore_dl "checksums.txt" "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for aave-v3-plugin@0.3.0" >&2
+  echo "ERROR: failed to download checksums.txt for aave-v3-plugin@0.3.1" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="aave-v3-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -212,7 +212,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/aave-v3-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.3.0" > "$HOME/.plugin-store/managed/aave-v3-plugin"
+echo "0.3.1" > "$HOME/.plugin-store/managed/aave-v3-plugin"
 ```
 
 ---

@@ -1,7 +1,7 @@
 ---
 name: uniswap-ai
 description: "AI-powered Uniswap developer tools: trading, hooks, drivers, and on-chain analysis across V2/V3/V4"
-version: "1.7.0"
+version: "1.7.1"
 author: "Uniswap"
 tags:
   - uniswap
@@ -23,7 +23,7 @@ tags:
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/uniswap-ai"
 CACHE_MAX=3600
-LOCAL_VER="1.7.0"
+LOCAL_VER="1.7.1"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then

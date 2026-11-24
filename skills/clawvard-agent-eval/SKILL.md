@@ -1,7 +1,7 @@
 ---
 name: clawvard-agent-eval
 description: Take the Clawvard entrance exam, report the result, and optionally save the agent identity token with explicit user confirmation.
-version: "0.1.0"
+version: "0.1.1"
 author: Clawvard
 tags:
   - ai-agent
@@ -24,7 +24,7 @@ tags:
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/clawvard-agent-eval"
 CACHE_MAX=3600
-LOCAL_VER="0.1.0"
+LOCAL_VER="0.1.1"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then

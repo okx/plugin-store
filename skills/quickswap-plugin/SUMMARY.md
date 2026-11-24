@@ -1,6 +1,6 @@
 # QuickSwap DEX — Plugin Summary
 
-**Version**: 0.1.2
+**Version**: 0.1.3
 **Chain**: Polygon (chain ID 137)
 **Protocol**: QuickSwap V3 (Algebra Protocol CLMM — no fee tiers)
 

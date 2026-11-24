@@ -1,6 +1,6 @@
 ---
 name: birdeye-plugin
-version: 0.1.0
+version: 0.1.1
 author: Dat Dang
 tags:
   - birdeye
@@ -27,7 +27,7 @@ description: Birdeye DeFi analytics with dual live access mode (apikey full cove
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/birdeye-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.1.0"
+LOCAL_VER="0.1.1"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -76,12 +76,12 @@ command -v npm >/dev/null 2>&1 || {
 # .github/workflows/plugin-publish.yml which uploads `birdeye-plugin-runtime.tgz`
 # alongside `checksums.txt` under each release tag.
 PKG_TMP=$(mktemp -d)
-RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/birdeye-plugin@0.1.0"
+RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/birdeye-plugin@0.1.1"
 curl -fsSL "${RELEASE_BASE}/birdeye-plugin-runtime.tgz" -o "$PKG_TMP/birdeye-plugin-runtime.tgz" || {
   echo "ERROR: failed to download birdeye-plugin-runtime.tgz from ${RELEASE_BASE}" >&2
   rm -rf "$PKG_TMP"; exit 1; }
 curl -fsSL "${RELEASE_BASE}/checksums.txt" -o "$PKG_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for birdeye-plugin@0.1.0" >&2
+  echo "ERROR: failed to download checksums.txt for birdeye-plugin@0.1.1" >&2
   rm -rf "$PKG_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="birdeye-plugin-runtime.tgz" '$2 == b {print $1; exit}' "$PKG_TMP/checksums.txt")
@@ -102,7 +102,7 @@ rm -rf "$PKG_TMP"
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.1.0" > "$HOME/.plugin-store/managed/birdeye-plugin"
+echo "0.1.1" > "$HOME/.plugin-store/managed/birdeye-plugin"
 ```
 
 ---

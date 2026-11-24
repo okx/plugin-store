@@ -1,7 +1,7 @@
 ---
 name: aave-v2-plugin
 description: Aave V2 exit tool on Ethereum, Polygon, and Avalanche - all reserves are governance-frozen. Redeem aTokens, repay debt cleanly via uint256.max sentinel, claim stkAAVE/WMATIC/WAVAX rewards. New supply/borrow rejected; redirects to aave-v3-plugin
-version: "0.1.1"
+version: "0.1.2"
 author: GeoGu360
 tags:
   - aave
@@ -31,7 +31,7 @@ tags:
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/aave-v2-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.1.1"
+LOCAL_VER="0.1.2"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -148,12 +148,12 @@ mkdir -p ~/.local/bin
 # .github/workflows/plugin-publish.yml which uploads `checksums.txt`
 # alongside the 9 platform binaries under each release tag.
 BIN_TMP=$(mktemp -d)
-RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/aave-v2-plugin@0.1.1"
+RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/aave-v2-plugin@0.1.2"
 curl -fsSL "${RELEASE_BASE}/aave-v2-plugin-${TARGET}${EXT}" -o "$BIN_TMP/aave-v2-plugin${EXT}" || {
   echo "ERROR: failed to download aave-v2-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 curl -fsSL "${RELEASE_BASE}/checksums.txt" -o "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for aave-v2-plugin@0.1.1" >&2
+  echo "ERROR: failed to download checksums.txt for aave-v2-plugin@0.1.2" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="aave-v2-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -177,7 +177,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/aave-v2-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.1.1" > "$HOME/.plugin-store/managed/aave-v2-plugin"
+echo "0.1.2" > "$HOME/.plugin-store/managed/aave-v2-plugin"
 ```
 
 ---

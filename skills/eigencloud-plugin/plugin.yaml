@@ -1,6 +1,6 @@
 schema_version: 1
 name: eigencloud-plugin
-version: "0.1.1"
+version: "0.1.2"
 description: "Restake LSTs on EigenLayer to earn AVS operator yield — stake, delegate, and manage your restaking positions"
 author:
   name: skylavis-sky

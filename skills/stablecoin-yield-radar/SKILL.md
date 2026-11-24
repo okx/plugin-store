@@ -1,6 +1,6 @@
 ---
 name: stablecoin-yield-radar
-version: 0.1.1
+version: 0.1.2
 description: >
   Query real-time stablecoin supply APY from Barker's yield index — 500+ protocols and 20+ CEX.
   Returns ranked APY, TVL, protocol, chain, asset. Use when users ask about stablecoin yields, best APY,
@@ -25,7 +25,7 @@ author: barker
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/stablecoin-yield-radar"
 CACHE_MAX=3600
-LOCAL_VER="0.1.1"
+LOCAL_VER="0.1.2"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then

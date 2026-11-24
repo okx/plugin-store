@@ -1,7 +1,7 @@
 ---
 name: EigenCloud
 description: Restake LSTs on EigenLayer to earn AVS operator yield — stake, delegate, and manage your restaking positions
-version: "0.1.1"
+version: "0.1.2"
 ---
 
 
@@ -19,7 +19,7 @@ version: "0.1.1"
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/eigencloud-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.1.1"
+LOCAL_VER="0.1.2"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -136,12 +136,12 @@ mkdir -p ~/.local/bin
 # .github/workflows/plugin-publish.yml which uploads `checksums.txt`
 # alongside the 9 platform binaries under each release tag.
 BIN_TMP=$(mktemp -d)
-RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/eigencloud-plugin@0.1.1"
+RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/eigencloud-plugin@0.1.2"
 curl -fsSL "${RELEASE_BASE}/eigencloud-plugin-${TARGET}${EXT}" -o "$BIN_TMP/eigencloud-plugin${EXT}" || {
   echo "ERROR: failed to download eigencloud-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 curl -fsSL "${RELEASE_BASE}/checksums.txt" -o "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for eigencloud-plugin@0.1.1" >&2
+  echo "ERROR: failed to download checksums.txt for eigencloud-plugin@0.1.2" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="eigencloud-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -165,7 +165,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/eigencloud-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.1.1" > "$HOME/.plugin-store/managed/eigencloud-plugin"
+echo "0.1.2" > "$HOME/.plugin-store/managed/eigencloud-plugin"
 ```
 
 ---
@@ -526,5 +526,5 @@ Run `eigencloud-plugin strategies` for full addresses.
 
 ```bash
 npx skills add okx/plugin-store --skill eigencloud-plugin
-eigencloud-plugin --version   # Expected: 0.1.1
+eigencloud-plugin --version   # Expected: 0.1.2
 ```

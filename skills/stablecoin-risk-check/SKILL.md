@@ -1,6 +1,6 @@
 ---
 name: stablecoin-risk-check
-version: 0.1.1
+version: 0.1.2
 description: >
   Assess stablecoin safety and risk profile across 500+ protocols. Covers depeg history, reserve composition,
   audit status, regulatory exposure, and market cap trends for major stablecoins
@@ -27,7 +27,7 @@ author: barker
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/stablecoin-risk-check"
 CACHE_MAX=3600
-LOCAL_VER="0.1.1"
+LOCAL_VER="0.1.2"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then

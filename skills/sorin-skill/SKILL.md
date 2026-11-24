@@ -1,7 +1,7 @@
 ---
 name: sorin-skill
 description: Use when the user asks crypto-related questions about a token, pool, chain, protocol, or project and the agent should answer with Sorin's DeFi gateway using clear, data-backed analysis.
-version: "1.0.1"
+version: "1.0.2"
 author: Sahara AI
 tags:
   - defi
@@ -26,7 +26,7 @@ tags:
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/sorin-skill"
 CACHE_MAX=3600
-LOCAL_VER="1.0.1"
+LOCAL_VER="1.0.2"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then

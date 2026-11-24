@@ -1,6 +1,6 @@
 ---
 name: mainstream-spot-order
-version: "1.0.0"
+version: "1.0.1"
 description: >
   Mainstream Spot Order v1.0 — Multi-chain DEX spot trading system.
   6-signal ensemble (Momentum, EMA, RSI, MACD, BB, BTC Overlay) on 15m bars,

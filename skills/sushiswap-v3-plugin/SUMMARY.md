@@ -1,6 +1,6 @@
 # SushiSwap V3 — Plugin Summary
 
-**Version**: 0.1.0
+**Version**: 0.1.3
 
 ## Overview
 

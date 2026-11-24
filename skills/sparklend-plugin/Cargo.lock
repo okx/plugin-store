@@ -2231,7 +2231,7 @@ dependencies = [
 
 [[package]]
 name = "sparklend-plugin"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "alloy-primitives",
  "alloy-sol-types",

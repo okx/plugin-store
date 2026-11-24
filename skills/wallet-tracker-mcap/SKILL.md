@@ -1,6 +1,6 @@
 ---
 name: wallet-tracker-mcap
-version: "1.0.0"
+version: "1.0.1"
 description: >
   Wallet Copy-Trade Bot v1.0 -- monitors target Solana wallets for meme token
   trades and auto-mirrors buys/sells with safety gates. Two follow modes:

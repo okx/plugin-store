@@ -321,7 +321,7 @@ def engine_state():
     return {
         "running": _running,
         "mode": C.MODE,
-        "version": "1.0.0",
+        "version": "1.0.1",
         "positionsCount": len(load_positions()),
         "maxPositions": C.MAX_POSITIONS,
         "totalBudget": C.TOTAL_BUDGET,

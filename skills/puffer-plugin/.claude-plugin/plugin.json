@@ -1,7 +1,7 @@
 {
   "name": "puffer-plugin",
   "description": "Liquid restaking on Puffer Finance - deposit ETH to mint pufETH, instant or queued withdraw, check positions",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": {
     "name": "GeoGu360",
     "github": "GeoGu360"

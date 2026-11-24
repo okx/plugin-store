@@ -1,7 +1,7 @@
 ---
 name: lifi-plugin
 description: LI.FI cross-chain bridge & swap aggregator - list chains/tokens, get quotes, plan multi-hop routes, execute bridges/swaps, track tx status across Ethereum, Arbitrum, Base, Optimism, BSC, and Polygon.
-version: "0.1.1"
+version: "0.1.2"
 author: GeoGu360
 tags:
   - bridge
@@ -27,7 +27,7 @@ tags:
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/lifi-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.1.1"
+LOCAL_VER="0.1.2"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -144,12 +144,12 @@ mkdir -p ~/.local/bin
 # .github/workflows/plugin-publish.yml which uploads `checksums.txt`
 # alongside the 9 platform binaries under each release tag.
 BIN_TMP=$(mktemp -d)
-RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/lifi-plugin@0.1.1"
+RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/lifi-plugin@0.1.2"
 curl -fsSL "${RELEASE_BASE}/lifi-plugin-${TARGET}${EXT}" -o "$BIN_TMP/lifi-plugin${EXT}" || {
   echo "ERROR: failed to download lifi-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 curl -fsSL "${RELEASE_BASE}/checksums.txt" -o "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for lifi-plugin@0.1.1" >&2
+  echo "ERROR: failed to download checksums.txt for lifi-plugin@0.1.2" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="lifi-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -173,7 +173,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/lifi-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.1.1" > "$HOME/.plugin-store/managed/lifi-plugin"
+echo "0.1.2" > "$HOME/.plugin-store/managed/lifi-plugin"
 ```
 
 ---

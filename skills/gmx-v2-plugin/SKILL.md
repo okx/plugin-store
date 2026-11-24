@@ -1,7 +1,7 @@
 ---
 name: gmx-v2-plugin
 description: "Trade perpetuals and spot on GMX V2 — open/close leveraged positions, place limit/stop orders, add/remove GM pool liquidity, query markets and positions. Trigger phrases: open position GMX, close position GMX, GMX trade, GMX leverage, GMX liquidity, deposit GM pool, withdraw GM pool, GMX stop loss, GMX take profit, cancel order GMX, claim funding fees GMX."
-version: "0.2.7"
+version: "0.2.8"
 author: "GeoGu360"
 tags:
   - perpetuals
@@ -25,7 +25,7 @@ tags:
 # Check for skill updates (1-hour cache)
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/gmx-v2-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.2.7"
+LOCAL_VER="0.2.8"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -137,12 +137,12 @@ mkdir -p ~/.local/bin
 
 # Download binary + checksums to a sandbox, verify SHA256 before installing.
 BIN_TMP=$(mktemp -d)
-RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/gmx-v2-plugin@0.2.7"
+RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/gmx-v2-plugin@0.2.8"
 curl -fsSL "${RELEASE_BASE}/gmx-v2-plugin-${TARGET}${EXT}" -o "$BIN_TMP/gmx-v2-plugin${EXT}" || {
   echo "ERROR: failed to download gmx-v2-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 curl -fsSL "${RELEASE_BASE}/checksums.txt" -o "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for gmx-v2-plugin@0.2.7" >&2
+  echo "ERROR: failed to download checksums.txt for gmx-v2-plugin@0.2.8" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="gmx-v2-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -166,7 +166,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/gmx-v2-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.2.7" > "$HOME/.plugin-store/managed/gmx-v2-plugin"
+echo "0.2.8" > "$HOME/.plugin-store/managed/gmx-v2-plugin"
 ```
 
 ---

@@ -1,6 +1,6 @@
 {
   "name": "stablecoin-market-brief",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Real-time stablecoin market overview - total market cap, yield-bearing cap, asset and chain distribution, plus market-wide APY versus US Treasury benchmark.",
   "author": {
     "name": "Barker",

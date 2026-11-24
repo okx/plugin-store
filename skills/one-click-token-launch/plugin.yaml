@@ -1,6 +1,6 @@
 schema_version: 1
 name: one-click-token-launch
-version: "1.0.0"
+version: "1.0.1"
 description: "One-click multi-launchpad token creation with bundled buy, IPFS metadata, MEV protection across 6 launchpads on Solana and BSC"
 author:
   name: "victorlee"

@@ -4,7 +4,7 @@ description: >
   Liquid restaking on Ethereum. Deposit ETH into ether.fi LiquidityPool to receive eETH,
   wrap eETH into weETH (ERC-4626 yield-bearing token) to earn staking + EigenLayer
   restaking rewards, unstake eETH back to ETH, check balances, and view current APY.
-version: "0.2.11"
+version: "0.2.12"
 author: GeoGu360
 tags:
   - liquid-staking
@@ -29,7 +29,7 @@ tags:
 # Check for skill updates (1-hour cache)
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/etherfi-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.2.11"
+LOCAL_VER="0.2.12"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -141,12 +141,12 @@ mkdir -p ~/.local/bin
 
 # Download binary + checksums to a sandbox, verify SHA256 before installing.
 BIN_TMP=$(mktemp -d)
-RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/etherfi-plugin@0.2.11"
+RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/etherfi-plugin@0.2.12"
 curl -fsSL "${RELEASE_BASE}/etherfi-plugin-${TARGET}${EXT}" -o "$BIN_TMP/etherfi-plugin${EXT}" || {
   echo "ERROR: failed to download etherfi-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 curl -fsSL "${RELEASE_BASE}/checksums.txt" -o "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for etherfi-plugin@0.2.11" >&2
+  echo "ERROR: failed to download checksums.txt for etherfi-plugin@0.2.12" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="etherfi-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -170,7 +170,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/etherfi-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.2.11" > "$HOME/.plugin-store/managed/etherfi-plugin"
+echo "0.2.12" > "$HOME/.plugin-store/managed/etherfi-plugin"
 ```
 
 ---

@@ -1,6 +1,6 @@
 ---
 name: market-structure-analyzer
-version: "3.0.0"
+version: "3.0.1"
 description: |
   Crypto market-structure research agent — 24+ indicators across derivatives, options (gamma wall, skew), on-chain (MVRV, smart money signals, DEX hot tokens), and macro sentiment. Powered by OKX CeFi CLI + OnchainOS + direct HTTP for options chain.
 

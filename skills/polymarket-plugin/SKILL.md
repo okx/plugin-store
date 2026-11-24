@@ -1,7 +1,7 @@
 ---
 name: polymarket-plugin
 description: "Trade prediction markets on Polymarket - buy outcome tokens (YES/NO and categorical markets), check positions, list markets, manage orders, redeem winning tokens, and deposit funds on Polygon. Trigger phrases: buy polymarket shares, sell polymarket position, check my polymarket positions, list polymarket markets, get polymarket market, cancel polymarket order, redeem polymarket tokens, polymarket yes token, polymarket no token, prediction market trade, polymarket price, get started with polymarket, just installed polymarket, how do I use polymarket, set up polymarket, polymarket quickstart, new to polymarket, polymarket setup, help me trade on polymarket, place a bet on, buy prediction market, bet on, trade on prediction markets, prediction trading, place a prediction market bet, i want to bet on, deposit, top up, fund, transfer in, add funds, fund polymarket, top up polymarket, add funds to polymarket, recharge polymarket, deposit usdc, deposit eth, polymarket deposit, BTC 5-minute, ETH 5-minute, 5-minute market, 5min market, short-term market, list 5-minute, BTC up or down, find 5-minute, view 5-minute, 5m updown, crypto 5m, 5-minute up-down, updown market, BTC 5min, ETH 5min, SOL 5min, 5-minute prediction."
-version: "0.7.1"
+version: "0.7.2"
 author: "skylavis-sky"
 tags:
   - prediction-market
@@ -61,7 +61,7 @@ Interactive usage (no `--autotrade-job`) is completely unaffected: the full conf
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/polymarket-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.7.1"
+LOCAL_VER="0.7.2"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -178,7 +178,7 @@ mkdir -p ~/.local/bin
 # .github/workflows/plugin-publish.yml which uploads `checksums.txt`
 # alongside the 9 platform binaries under each release tag.
 BIN_TMP=$(mktemp -d)
-TAG="plugins/polymarket-plugin@0.7.1"
+TAG="plugins/polymarket-plugin@0.7.2"
 
 # Robust asset download. Prefer `gh release download` — it resolves the
 # asset via the GitHub API and follows the signed-redirect properly,
@@ -206,7 +206,7 @@ _pluginstore_dl "polymarket-plugin-${TARGET}${EXT}" "$BIN_TMP/polymarket-plugin$
   echo "ERROR: failed to download polymarket-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 _pluginstore_dl "checksums.txt" "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for polymarket-plugin@0.7.1" >&2
+  echo "ERROR: failed to download checksums.txt for polymarket-plugin@0.7.2" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="polymarket-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -230,7 +230,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/polymarket-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.7.1" > "$HOME/.plugin-store/managed/polymarket-plugin"
+echo "0.7.2" > "$HOME/.plugin-store/managed/polymarket-plugin"
 ```
 
 ---
@@ -455,7 +455,7 @@ The first `buy` or `sell` automatically derives your Polymarket API credentials 
 polymarket-plugin --version
 ```
 
-Expected: `polymarket-plugin 0.7.1`. If missing or wrong version, run the install script in **Pre-flight Dependencies** above.
+Expected: `polymarket-plugin 0.7.2`. If missing or wrong version, run the install script in **Pre-flight Dependencies** above.
 
 ### Step 2  -  Install `onchainos` CLI (required for buy/sell/cancel/redeem only)
 
@@ -1644,4 +1644,4 @@ If a command exits with `ok: false` and no actionable suggestion, run the same c
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md) for full version history. Current version: **0.7.1** (2026-09-03).
+See [CHANGELOG.md](CHANGELOG.md) for full version history. Current version: **0.7.2**.

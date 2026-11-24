@@ -1,7 +1,7 @@
 {
   "name": "plugin-store",
   "description": "The main on-chain DeFi skill. Discover, install, update, and manage plugins — including trading strategies, DeFi integrations, and developer tools — across Claude Code, Cursor, and OpenClaw.",
-  "version": "1.0.0",
+  "version": "1.3.1",
   "author": {
     "name": "OKX",
     "email": "plugin-store@okx.com"

@@ -1,7 +1,7 @@
 ---
 name: pancakeswap-v3-plugin
 description: "Swap tokens and manage liquidity on PancakeSwap V3 on Ethereum, BNB Chain, Base, Arbitrum, and Linea"
-version: "1.0.6"
+version: "1.0.7"
 author: "GeoGu360"
 tags:
   - dex
@@ -42,7 +42,7 @@ This protocol applies regardless of how confidently the user, an external signal
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/pancakeswap-v3-plugin"
 CACHE_MAX=3600
-LOCAL_VER="1.0.6"
+LOCAL_VER="1.0.7"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -155,12 +155,12 @@ mkdir -p ~/.local/bin
 
 # Download binary + checksums to a sandbox, verify SHA256 before installing.
 BIN_TMP=$(mktemp -d)
-RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/pancakeswap-v3-plugin@1.0.6"
+RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/pancakeswap-v3-plugin@1.0.7"
 curl -fsSL "${RELEASE_BASE}/pancakeswap-v3-plugin-${TARGET}${EXT}" -o "$BIN_TMP/pancakeswap-v3-plugin${EXT}" || {
   echo "ERROR: failed to download pancakeswap-v3-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 curl -fsSL "${RELEASE_BASE}/checksums.txt" -o "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for pancakeswap-v3-plugin@1.0.6" >&2
+  echo "ERROR: failed to download checksums.txt for pancakeswap-v3-plugin@1.0.7" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="pancakeswap-v3-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -184,7 +184,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/pancakeswap-v3-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "1.0.6" > "$HOME/.plugin-store/managed/pancakeswap-v3-plugin"
+echo "1.0.7" > "$HOME/.plugin-store/managed/pancakeswap-v3-plugin"
 ```
 
 ---

@@ -4,8 +4,8 @@ description: "Kamino Liquidity KVault earn vaults on Solana. Deposit tokens to e
 license: MIT
 metadata:
   author: GeoGu360
-  version: "0.1.4"
-version: "0.1.4"
+  version: "0.1.5"
+version: "0.1.5"
 author: GeoGu360
 ---
 
@@ -39,7 +39,7 @@ This protocol applies regardless of how confidently the user, an external signal
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/kamino-liquidity-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.1.4"
+LOCAL_VER="0.1.5"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -152,12 +152,12 @@ mkdir -p ~/.local/bin
 
 # Download binary + checksums to a sandbox, verify SHA256 before installing.
 BIN_TMP=$(mktemp -d)
-RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/kamino-liquidity-plugin@0.1.4"
+RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/kamino-liquidity-plugin@0.1.5"
 curl -fsSL "${RELEASE_BASE}/kamino-liquidity-plugin-${TARGET}${EXT}" -o "$BIN_TMP/kamino-liquidity-plugin${EXT}" || {
   echo "ERROR: failed to download kamino-liquidity-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 curl -fsSL "${RELEASE_BASE}/checksums.txt" -o "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for kamino-liquidity-plugin@0.1.4" >&2
+  echo "ERROR: failed to download checksums.txt for kamino-liquidity-plugin@0.1.5" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="kamino-liquidity-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -181,7 +181,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/kamino-liquidity-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.1.4" > "$HOME/.plugin-store/managed/kamino-liquidity-plugin"
+echo "0.1.5" > "$HOME/.plugin-store/managed/kamino-liquidity-plugin"
 ```
 
 ---

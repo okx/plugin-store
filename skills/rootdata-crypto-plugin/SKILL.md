@@ -1,7 +1,7 @@
 ---
 name: rootdata-crypto-plugin
 description: "RootData is a leading Web3 data platform covering crypto projects, investors, funding data, and personnel movements. This skill is the OKX-dedicated integration, isolated from the standard RootData skill with its own API key namespace and endpoints."
-version: "1.0.0"
+version: "1.0.1"
 author: "rootdata"
 tags:
   - crypto
@@ -30,7 +30,7 @@ tags:
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/rootdata-crypto-plugin"
 CACHE_MAX=3600
-LOCAL_VER="1.0.0"
+LOCAL_VER="1.0.1"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then

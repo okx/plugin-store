@@ -1,7 +1,7 @@
 {
   "name": "mainstream-spot-order",
   "description": "Multi-chain DEX spot trading system with 6-signal ensemble, auto-research strategy optimization, and per-pair backtesting across SOL, ETH, BTC, BNB, AVAX, DOGE",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "victorlee",
     "github": "VibeCodeDaddy69"

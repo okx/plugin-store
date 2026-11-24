@@ -1,6 +1,6 @@
 schema_version: 1
 name: clawvard-agent-eval
-version: "0.1.0"
+version: "0.1.1"
 description: "Take the Clawvard entrance exam, report the result, and optionally save the agent identity token with user confirmation."
 author:
   name: "Clawvard"

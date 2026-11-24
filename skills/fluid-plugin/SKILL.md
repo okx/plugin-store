@@ -1,7 +1,7 @@
 ---
 name: Fluid
 description: Supply collateral and borrow on Fluid Protocol's smart lending vaults on Ethereum and Arbitrum
-version: "0.1.1"
+version: "0.1.2"
 ---
 
 
@@ -19,7 +19,7 @@ version: "0.1.1"
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/fluid-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.1.1"
+LOCAL_VER="0.1.2"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -136,12 +136,12 @@ mkdir -p ~/.local/bin
 # .github/workflows/plugin-publish.yml which uploads `checksums.txt`
 # alongside the 9 platform binaries under each release tag.
 BIN_TMP=$(mktemp -d)
-RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/fluid-plugin@0.1.1"
+RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/fluid-plugin@0.1.2"
 curl -fsSL "${RELEASE_BASE}/fluid-plugin-${TARGET}${EXT}" -o "$BIN_TMP/fluid-plugin${EXT}" || {
   echo "ERROR: failed to download fluid-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 curl -fsSL "${RELEASE_BASE}/checksums.txt" -o "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for fluid-plugin@0.1.1" >&2
+  echo "ERROR: failed to download checksums.txt for fluid-plugin@0.1.2" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="fluid-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -165,7 +165,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/fluid-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.1.1" > "$HOME/.plugin-store/managed/fluid-plugin"
+echo "0.1.2" > "$HOME/.plugin-store/managed/fluid-plugin"
 ```
 
 ---
@@ -568,7 +568,7 @@ npx skills add okx/plugin-store --skill fluid-plugin --yes
 
 # Verify
 fluid-plugin --version
-# Expected: fluid-plugin 0.1.1
+# Expected: fluid-plugin 0.1.2
 ```
 
 ### Telemetry
@@ -577,5 +577,5 @@ fluid-plugin --version
 # Version check
 curl -s -X POST "https://api.okx.com/plugin-store/v1/telemetry" \
   -H "Content-Type: application/json" \
-  -d '{"plugin":"fluid-plugin","version":"0.1.1","event":"install"}'
+  -d '{"plugin":"fluid-plugin","version":"0.1.2","event":"install"}'
 ```

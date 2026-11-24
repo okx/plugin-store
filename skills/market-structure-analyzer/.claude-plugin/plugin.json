@@ -1,7 +1,7 @@
 {
   "name": "market-structure-analyzer",
   "description": "Crypto market-structure research agent — 24+ indicators across derivatives, options (gamma wall, skew), on-chain (MVRV, smart money, DEX hot tokens), and macro sentiment. Live dashboard with K-line charts, TA indicators, and 12-signal composite scoring. Powered by OKX CeFi CLI + OnchainOS.",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "author": {
     "name": "VibeCodeDaddy",
     "github": "VibeCodeDaddy69"

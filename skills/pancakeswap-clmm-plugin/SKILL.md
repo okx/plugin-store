@@ -1,7 +1,7 @@
 ---
 name: pancakeswap-clmm-plugin
 description: "PancakeSwap V3 CLMM farming plugin. Stake V3 LP NFTs into MasterChefV3 to earn CAKE rewards, harvest CAKE, collect swap fees, and view positions across BSC, Ethereum, Base, and Arbitrum. Trigger phrases: stake LP NFT, farm CAKE, harvest CAKE rewards, collect fees, unfarm position, PancakeSwap farming, view positions."
-version: "0.1.9"
+version: "0.1.10"
 author: "skylavis-sky"
 tags:
   - dex
@@ -25,7 +25,7 @@ tags:
 # Check for skill updates (1-hour cache)
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/pancakeswap-clmm-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.1.9"
+LOCAL_VER="0.1.10"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -137,12 +137,12 @@ mkdir -p ~/.local/bin
 
 # Download binary + checksums to a sandbox, verify SHA256 before installing.
 BIN_TMP=$(mktemp -d)
-RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/pancakeswap-clmm-plugin@0.1.9"
+RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/pancakeswap-clmm-plugin@0.1.10"
 curl -fsSL "${RELEASE_BASE}/pancakeswap-clmm-plugin-${TARGET}${EXT}" -o "$BIN_TMP/pancakeswap-clmm-plugin${EXT}" || {
   echo "ERROR: failed to download pancakeswap-clmm-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 curl -fsSL "${RELEASE_BASE}/checksums.txt" -o "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for pancakeswap-clmm-plugin@0.1.9" >&2
+  echo "ERROR: failed to download checksums.txt for pancakeswap-clmm-plugin@0.1.10" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="pancakeswap-clmm-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -166,7 +166,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/pancakeswap-clmm-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.1.9" > "$HOME/.plugin-store/managed/pancakeswap-clmm-plugin"
+echo "0.1.10" > "$HOME/.plugin-store/managed/pancakeswap-clmm-plugin"
 ```
 
 ---

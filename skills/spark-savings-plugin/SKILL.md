@@ -1,7 +1,7 @@
 ---
 name: spark-savings-plugin
 description: Spark Savings - earn Sky Savings Rate (SSR) on USDS via the sUSDS yield-bearing vault. Deposit USDS or upgrade DAI 1:1, redeem any time, no collateral, no liquidation. Supports Ethereum (ERC-4626 vault), Base & Arbitrum (Spark PSM).
-version: "0.1.1"
+version: "0.1.2"
 author: GeoGu360
 tags:
   - savings
@@ -30,7 +30,7 @@ tags:
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/spark-savings-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.1.1"
+LOCAL_VER="0.1.2"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -147,12 +147,12 @@ mkdir -p ~/.local/bin
 # .github/workflows/plugin-publish.yml which uploads `checksums.txt`
 # alongside the 9 platform binaries under each release tag.
 BIN_TMP=$(mktemp -d)
-RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/spark-savings-plugin@0.1.1"
+RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/spark-savings-plugin@0.1.2"
 curl -fsSL "${RELEASE_BASE}/spark-savings-plugin-${TARGET}${EXT}" -o "$BIN_TMP/spark-savings-plugin${EXT}" || {
   echo "ERROR: failed to download spark-savings-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 curl -fsSL "${RELEASE_BASE}/checksums.txt" -o "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for spark-savings-plugin@0.1.1" >&2
+  echo "ERROR: failed to download checksums.txt for spark-savings-plugin@0.1.2" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="spark-savings-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -176,7 +176,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/spark-savings-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.1.1" > "$HOME/.plugin-store/managed/spark-savings-plugin"
+echo "0.1.2" > "$HOME/.plugin-store/managed/spark-savings-plugin"
 ```
 
 ---

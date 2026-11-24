@@ -1,7 +1,7 @@
 ---
 name: fourmeme-plugin
 description: "Trade and create memecoins on Four.meme (BNB Chain). Buy/sell pre-graduate bonding-curve tokens, launch new tokens, query holdings, register as Agent. Trigger phrases: buy four meme, sell four meme token, four.meme price, fourmeme quote, my fourmeme positions, list four meme tokens, trending four meme, search four meme, create four meme token, launch memecoin on BSC, four meme login, fourmeme holdings, four meme events, agent register on four meme."
-version: "0.1.1"
+version: "0.1.2"
 author: "GeoGu360"
 tags:
   - meme
@@ -29,7 +29,7 @@ tags:
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/fourmeme-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.1.1"
+LOCAL_VER="0.1.2"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -146,12 +146,12 @@ mkdir -p ~/.local/bin
 # .github/workflows/plugin-publish.yml which uploads `checksums.txt`
 # alongside the 9 platform binaries under each release tag.
 BIN_TMP=$(mktemp -d)
-RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/fourmeme-plugin@0.1.1"
+RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/fourmeme-plugin@0.1.2"
 curl -fsSL "${RELEASE_BASE}/fourmeme-plugin-${TARGET}${EXT}" -o "$BIN_TMP/fourmeme-plugin${EXT}" || {
   echo "ERROR: failed to download fourmeme-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 curl -fsSL "${RELEASE_BASE}/checksums.txt" -o "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for fourmeme-plugin@0.1.1" >&2
+  echo "ERROR: failed to download checksums.txt for fourmeme-plugin@0.1.2" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="fourmeme-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -175,7 +175,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/fourmeme-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.1.1" > "$HOME/.plugin-store/managed/fourmeme-plugin"
+echo "0.1.2" > "$HOME/.plugin-store/managed/fourmeme-plugin"
 ```
 
 ---

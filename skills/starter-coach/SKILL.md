@@ -9,7 +9,7 @@ description: >
   vibe trading, paper trade, backtest strategy, go live trading, build trading strategy,
   交易机器人, 策略构建, 量化策略, 自动交易, 做单机器人, 帮我建策略
 
-version: "1.0.0"
+version: "1.0.1"
 updated: 2026-04-30
 ---
 

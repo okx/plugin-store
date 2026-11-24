@@ -6,7 +6,7 @@ description: >
   1-step instant withdraw (single tx, pays the exit fee - default 1%) or the 2-step queued
   withdraw (fee-free, ~14 days). All write commands print structured JSON to stdout so external
   agents can decide the next step without parsing stderr.
-version: 0.1.1
+version: 0.1.2
 author: GeoGu360
 tags:
   - liquid-staking
@@ -33,7 +33,7 @@ tags:
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/puffer-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.1.1"
+LOCAL_VER="0.1.2"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -150,12 +150,12 @@ mkdir -p ~/.local/bin
 # .github/workflows/plugin-publish.yml which uploads `checksums.txt`
 # alongside the 9 platform binaries under each release tag.
 BIN_TMP=$(mktemp -d)
-RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/puffer-plugin@0.1.1"
+RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/puffer-plugin@0.1.2"
 curl -fsSL "${RELEASE_BASE}/puffer-plugin-${TARGET}${EXT}" -o "$BIN_TMP/puffer-plugin${EXT}" || {
   echo "ERROR: failed to download puffer-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 curl -fsSL "${RELEASE_BASE}/checksums.txt" -o "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for puffer-plugin@0.1.1" >&2
+  echo "ERROR: failed to download checksums.txt for puffer-plugin@0.1.2" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="puffer-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -179,7 +179,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/puffer-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.1.1" > "$HOME/.plugin-store/managed/puffer-plugin"
+echo "0.1.2" > "$HOME/.plugin-store/managed/puffer-plugin"
 ```
 
 ---

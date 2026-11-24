@@ -1,7 +1,7 @@
 ---
 name: morpho-plugin
 description: "Supply, borrow and earn yield on Morpho — a permissionless lending protocol with $5B+ TVL. Trigger phrases: supply to morpho, deposit to morpho vault, borrow from morpho, repay morpho loan, morpho health factor, my morpho positions, morpho interest rates, claim morpho rewards, morpho markets, metamorpho vaults."
-version: "0.2.10"
+version: "0.2.11"
 author: "GeoGu360"
 tags:
   - lending
@@ -27,7 +27,7 @@ tags:
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/morpho-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.2.10"
+LOCAL_VER="0.2.11"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -144,7 +144,7 @@ mkdir -p ~/.local/bin
 # .github/workflows/plugin-publish.yml which uploads `checksums.txt`
 # alongside the 9 platform binaries under each release tag.
 BIN_TMP=$(mktemp -d)
-TAG="plugins/morpho-plugin@0.2.10"
+TAG="plugins/morpho-plugin@0.2.11"
 
 # Robust asset download. Prefer `gh release download` — it resolves the
 # asset via the GitHub API and follows the signed-redirect properly,
@@ -172,7 +172,7 @@ _pluginstore_dl "morpho-plugin-${TARGET}${EXT}" "$BIN_TMP/morpho-plugin${EXT}" |
   echo "ERROR: failed to download morpho-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 _pluginstore_dl "checksums.txt" "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for morpho-plugin@0.2.10" >&2
+  echo "ERROR: failed to download checksums.txt for morpho-plugin@0.2.11" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="morpho-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -196,7 +196,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/morpho-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.2.10" > "$HOME/.plugin-store/managed/morpho-plugin"
+echo "0.2.11" > "$HOME/.plugin-store/managed/morpho-plugin"
 ```
 
 ---

@@ -4,7 +4,7 @@ description: "This is the main on-chain DeFi skill. Use it for ALL of the follow
 license: Apache-2.0
 metadata:
   author: okx
-  version: "1.3.0"
+  version: "1.3.1"
   homepage: "https://github.com/okx/plugin-store"
 ---
 

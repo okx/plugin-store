@@ -11,7 +11,7 @@ description: >
   dev rug detection, bundler filter, on-chain scanning strategy, 扫链, Meme 扫链,
   or wants to automatically scan and trade pump.fun migrated tokens based on memepump.
 
-version: 1.0.0
+version: 1.0.1
 updated: 2026-03-26
 ---
 
@@ -30,7 +30,7 @@ updated: 2026-03-26
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/meme-trench-scanner"
 CACHE_MAX=3600
-LOCAL_VER="1.0.0"
+LOCAL_VER="1.0.1"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then

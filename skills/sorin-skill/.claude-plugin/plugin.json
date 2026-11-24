@@ -1,7 +1,7 @@
 {
   "name": "sorin-skill",
   "description": "Answer DeFi questions about tokens, pools, chains, protocols, and projects using Sahara's Sorin DeFi AI Services Gateway",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "author": {
     "name": "Sahara AI"
   },

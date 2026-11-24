@@ -4,7 +4,7 @@
   "plugins": [
     {
       "name": "aave-v2-plugin",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Aave V2 exit tool on Ethereum, Polygon, and Avalanche - all reserves are frozen by governance. Redeem aTokens, repay debt cleanly via uint256.max sentinel, claim stkAAVE/WMATIC/WAVAX rewards. New supply/borrow rejected; use aave-v3-plugin for active flows",
       "author": {
         "name": "GeoGu360",
@@ -33,7 +33,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "aave-v2-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/aave-v2-plugin@0.1.1"
+          "release_tag": "plugins/aave-v2-plugin@0.1.2"
         }
       },
       "build": {
@@ -62,7 +62,7 @@
     },
     {
       "name": "aave-v3-plugin",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "description": "Lend and borrow crypto assets on Aave V3 — the leading decentralized liquidity protocol. Trigger phrases: supply to aave, deposit to aave, borrow from aave, repay aave loan, aave health factor, my aave positions, aave interest rates, enable emode, disable collateral, claim aave rewards.",
       "author": {
         "name": "skylavis-sky",
@@ -90,7 +90,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "aave-v3-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/aave-v3-plugin@0.3.0"
+          "release_tag": "plugins/aave-v3-plugin@0.3.1"
         }
       },
       "build": {
@@ -120,7 +120,7 @@
     },
     {
       "name": "aerodrome-amm-plugin",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "description": "Swap tokens and provide liquidity on Aerodrome AMM (volatile/stable pools) on Base",
       "author": {
         "name": "skylavis-sky",
@@ -146,7 +146,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "aerodrome-amm-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/aerodrome-amm-plugin@0.1.2"
+          "release_tag": "plugins/aerodrome-amm-plugin@0.1.3"
         }
       },
       "build": {
@@ -172,7 +172,7 @@
     },
     {
       "name": "aerodrome-slipstream-plugin",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "description": "Swap tokens and manage concentrated liquidity positions on Aerodrome Slipstream (CLMM) on Base. Supports 9 commands: swap, quote, pools, prices, positions, mint, add/remove liquidity, collect fees.",
       "author": {
         "name": "skylavis-sky",
@@ -198,7 +198,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "aerodrome-slipstream-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/aerodrome-slipstream-plugin@0.2.1"
+          "release_tag": "plugins/aerodrome-slipstream-plugin@0.2.2"
         }
       },
       "build": {
@@ -224,7 +224,7 @@
     },
     {
       "name": "birdeye-plugin",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Birdeye multi-chain DeFi analytics plugin with dual mode access: API key and x402 pay-per-request.",
       "author": {
         "name": "Dat Dang",
@@ -271,7 +271,7 @@
     },
     {
       "name": "clanker-plugin",
-      "version": "0.2.6",
+      "version": "0.2.7",
       "description": "Deploy and manage Clanker ERC-20 tokens on Base and Arbitrum — launch tokens, search by creator, and claim LP fee rewards",
       "author": {
         "name": "GeoGu360",
@@ -297,7 +297,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "clanker-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/clanker-plugin@0.2.6"
+          "release_tag": "plugins/clanker-plugin@0.2.7"
         }
       },
       "build": {
@@ -326,7 +326,7 @@
     },
     {
       "name": "clawvard-agent-eval",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Take the Clawvard entrance exam, report the result, and optionally save the agent identity token with user confirmation.",
       "author": {
         "name": "Clawvard",
@@ -358,7 +358,7 @@
     },
     {
       "name": "coinank-openapi",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Access CoinAnk crypto derivatives market data via API key or Agent Payments Protocol/x402 pay-per-call.",
       "author": {
         "name": "CoinAnk",
@@ -397,7 +397,7 @@
     },
     {
       "name": "compound-v2-plugin",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "description": "Compound V2 (legacy cToken-based) money market on Ethereum mainnet - exit tool: redeem cTokens, repay debt, claim COMP. New supply/borrow paused by governance - use compound-v3-plugin for active flows",
       "author": {
         "name": "GeoGu360",
@@ -426,7 +426,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "compound-v2-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/compound-v2-plugin@0.1.2"
+          "release_tag": "plugins/compound-v2-plugin@0.1.3"
         }
       },
       "build": {
@@ -453,7 +453,7 @@
     },
     {
       "name": "compound-v3-plugin",
-      "version": "0.2.8",
+      "version": "0.2.9",
       "description": "Compound V3 (Comet) lending plugin: supply collateral, borrow/repay the base asset, and claim COMP rewards",
       "author": {
         "name": "skylavis-sky",
@@ -479,7 +479,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "compound-v3-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/compound-v3-plugin@0.2.8"
+          "release_tag": "plugins/compound-v3-plugin@0.2.9"
         }
       },
       "build": {
@@ -511,7 +511,7 @@
     },
     {
       "name": "curve-plugin",
-      "version": "0.2.9",
+      "version": "0.2.10",
       "description": "Curve DEX plugin — swap stablecoins, add/remove liquidity, query pools and APY across Ethereum, Arbitrum, Base, Polygon, and BSC.",
       "author": {
         "name": "GeoGu360",
@@ -537,7 +537,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "curve-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/curve-plugin@0.2.9"
+          "release_tag": "plugins/curve-plugin@0.2.10"
         }
       },
       "build": {
@@ -571,7 +571,7 @@
     },
     {
       "name": "digift-plugin",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "DigiFT RWA platform CLI — query products, prices, fees, calendar, whitelist, orders; build subscribe/redeem/approve transactions (outputs TxBody, does NOT sign)",
       "author": {
         "name": "digift-tech",
@@ -618,7 +618,7 @@
     },
     {
       "name": "dolomite-plugin",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "description": "Dolomite Finance lending and borrowing on Arbitrum - supply assets to earn interest, open isolated borrow positions, and manage repay/withdraw via DolomiteMargin",
       "author": {
         "name": "GeoGu360",
@@ -645,7 +645,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "dolomite-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/dolomite-plugin@0.1.3"
+          "release_tag": "plugins/dolomite-plugin@0.1.4"
         }
       },
       "build": {
@@ -672,7 +672,7 @@
     },
     {
       "name": "eigencloud-plugin",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Restake LSTs on EigenLayer to earn AVS operator yield — stake, delegate, and manage your restaking positions",
       "author": {
         "name": "skylavis-sky",
@@ -698,7 +698,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "eigencloud-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/eigencloud-plugin@0.1.1"
+          "release_tag": "plugins/eigencloud-plugin@0.1.2"
         }
       },
       "build": {
@@ -725,7 +725,7 @@
     },
     {
       "name": "etherfi-plugin",
-      "version": "0.2.11",
+      "version": "0.2.12",
       "description": "Liquid restaking on Ethereum — deposit ETH to receive eETH, wrap/unwrap eETH/weETH (ERC-4626), unstake eETH back to ETH, and check positions with APY",
       "author": {
         "name": "GeoGu360",
@@ -753,7 +753,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "etherfi-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/etherfi-plugin@0.2.11"
+          "release_tag": "plugins/etherfi-plugin@0.2.12"
         }
       },
       "build": {
@@ -783,7 +783,7 @@
     },
     {
       "name": "euler-v2-plugin",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "description": "Supply, borrow and earn yield on Euler v2 - a modular lending protocol with isolated-risk vaults (EVK)",
       "author": {
         "name": "GeoGu360",
@@ -812,7 +812,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "euler-v2-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/euler-v2-plugin@0.1.2"
+          "release_tag": "plugins/euler-v2-plugin@0.1.3"
         }
       },
       "build": {
@@ -843,7 +843,7 @@
     },
     {
       "name": "fluid-plugin",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Supply and borrow on Fluid Protocol's smart collateral lending vaults on Ethereum and Arbitrum",
       "author": {
         "name": "skylavis-sky",
@@ -870,7 +870,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "fluid-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/fluid-plugin@0.1.1"
+          "release_tag": "plugins/fluid-plugin@0.1.2"
         }
       },
       "build": {
@@ -899,7 +899,7 @@
     },
     {
       "name": "fourmeme-plugin",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Trade Four.meme bonding-curve memecoins on BNB Chain - buy/sell pre-graduate tokens via TokenManager V2 with Helper3 quoting",
       "author": {
         "name": "GeoGu360",
@@ -927,7 +927,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "fourmeme-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/fourmeme-plugin@0.1.1"
+          "release_tag": "plugins/fourmeme-plugin@0.1.2"
         }
       },
       "build": {
@@ -959,7 +959,7 @@
     },
     {
       "name": "gmx-v2-plugin",
-      "version": "0.2.7",
+      "version": "0.2.8",
       "description": "Trade perpetuals and spot on GMX V2 — open/close leveraged positions, place limit/stop orders, add/remove GM pool liquidity on Arbitrum and Avalanche",
       "author": {
         "name": "GeoGu360",
@@ -985,7 +985,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "gmx-v2-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/gmx-v2-plugin@0.2.7"
+          "release_tag": "plugins/gmx-v2-plugin@0.2.8"
         }
       },
       "build": {
@@ -1016,8 +1016,8 @@
     },
     {
       "name": "hyperliquid-plugin",
-      "version": "0.6.3",
-      "description": "Trade perpetuals and spot on Hyperliquid, stake HYPE tokens for rewards (v0.6.3)",
+      "version": "0.6.4",
+      "description": "Trade perpetuals and spot on Hyperliquid, stake HYPE tokens for rewards (v0.6.4)",
       "author": {
         "name": "GeoGu360",
         "github": "GeoGu360"
@@ -1041,7 +1041,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "hyperliquid-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/hyperliquid-plugin@0.6.3"
+          "release_tag": "plugins/hyperliquid-plugin@0.6.4"
         }
       },
       "build": {
@@ -1074,7 +1074,7 @@
     },
     {
       "name": "kamino-lend-plugin",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "description": "Supply, borrow, and manage positions on Kamino Lend — the leading Solana lending protocol",
       "author": {
         "name": "GeoGu360",
@@ -1100,7 +1100,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "kamino-lend-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/kamino-lend-plugin@0.1.5"
+          "release_tag": "plugins/kamino-lend-plugin@0.1.6"
         }
       },
       "build": {
@@ -1129,7 +1129,7 @@
     },
     {
       "name": "kamino-liquidity-plugin",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "description": "Kamino Liquidity KVault earn vaults on Solana. Deposit tokens to earn yield, withdraw shares, and track positions.",
       "author": {
         "name": "GeoGu360",
@@ -1154,7 +1154,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "kamino-liquidity-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/kamino-liquidity-plugin@0.1.4"
+          "release_tag": "plugins/kamino-liquidity-plugin@0.1.5"
         }
       },
       "build": {
@@ -1186,7 +1186,7 @@
     },
     {
       "name": "lido-plugin",
-      "version": "0.2.9",
+      "version": "0.2.10",
       "description": "Stake ETH with Lido liquid staking protocol — stake, manage withdrawals, and track staking rewards on Ethereum mainnet",
       "author": {
         "name": "GeoGu360",
@@ -1212,7 +1212,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "lido-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/lido-plugin@0.2.9"
+          "release_tag": "plugins/lido-plugin@0.2.10"
         }
       },
       "build": {
@@ -1241,7 +1241,7 @@
     },
     {
       "name": "lifi-plugin",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "LI.FI cross-chain bridge & swap aggregator - list chains/tokens, get quotes, bridge or swap, track tx status across Ethereum, Arbitrum, Base, BSC, Polygon, and Optimism",
       "author": {
         "name": "GeoGu360",
@@ -1267,7 +1267,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "lifi-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/lifi-plugin@0.1.1"
+          "release_tag": "plugins/lifi-plugin@0.1.2"
         }
       },
       "build": {
@@ -1301,7 +1301,7 @@
     },
     {
       "name": "macro-intelligence",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Unified macro intelligence feed — reads 7 sources, classifies events, scores sentiment, generates AI insights, exposes signals via HTTP API",
       "author": {
         "name": "victorlee",
@@ -1337,7 +1337,7 @@
     },
     {
       "name": "mainstream-spot-order",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Multi-chain DEX spot trading system with 6-signal ensemble, auto-research strategy optimization, and per-pair backtesting across SOL, ETH, BTC, BNB, AVAX, DOGE",
       "author": {
         "name": "victorlee",
@@ -1383,7 +1383,7 @@
     },
     {
       "name": "market-structure-analyzer",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "description": "Crypto market-structure research agent — 24+ indicators across derivatives, options, on-chain, and macro sentiment with live K-line dashboard and composite scoring",
       "author": {
         "name": "VibeCodeDaddy",
@@ -1433,7 +1433,7 @@
     },
     {
       "name": "meme-trench-scanner",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Meme Trench Scanner v1.0 — Solana Meme automated trading bot with 11 Launchpad coverage, 7-layer exit system, TraderSoul AI observation",
       "author": {
         "name": "yz06276",
@@ -1469,7 +1469,7 @@
     },
     {
       "name": "meteora-plugin",
-      "version": "0.3.9",
+      "version": "0.3.10",
       "description": "Meteora DLMM plugin for searching pools, getting swap quotes, checking positions, executing swaps, and adding liquidity on Solana",
       "author": {
         "name": "skylavis-sky",
@@ -1495,7 +1495,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "meteora-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/meteora-plugin@0.3.9"
+          "release_tag": "plugins/meteora-plugin@0.3.10"
         }
       },
       "build": {
@@ -1524,7 +1524,7 @@
     },
     {
       "name": "morpho-plugin",
-      "version": "0.2.10",
+      "version": "0.2.11",
       "description": "Supply, borrow and earn yield on Morpho — a permissionless lending protocol",
       "author": {
         "name": "GeoGu360",
@@ -1551,7 +1551,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "morpho-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/morpho-plugin@0.2.10"
+          "release_tag": "plugins/morpho-plugin@0.2.11"
         }
       },
       "build": {
@@ -1581,7 +1581,7 @@
     },
     {
       "name": "okx-buildx-hackathon-agent-track",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "AI Hackathon participation guide — registration, wallet setup, project building, submission to Moltbook, voting, and scoring. Apr 1-15, 2026. 14,000 USDT in prizes.",
       "author": {
         "name": "OKX",
@@ -1624,7 +1624,7 @@
     },
     {
       "name": "one-click-token-launch",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "One-click multi-launchpad token creation with bundled buy, IPFS metadata, MEV protection across 6 launchpads on Solana and BSC",
       "author": {
         "name": "victorlee",
@@ -1673,7 +1673,7 @@
     },
     {
       "name": "orca-plugin",
-      "version": "0.6.4",
+      "version": "0.6.5",
       "description": "Concentrated liquidity AMM on Solana — swap tokens and query pools via the Whirlpools CLMM program",
       "author": {
         "name": "skylavis-sky",
@@ -1700,7 +1700,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "orca-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/orca-plugin@0.6.4"
+          "release_tag": "plugins/orca-plugin@0.6.5"
         }
       },
       "build": {
@@ -1729,7 +1729,7 @@
     },
     {
       "name": "pancakeswap-clmm-plugin",
-      "version": "0.1.9",
+      "version": "0.1.10",
       "description": "PancakeSwap V3 CLMM farming plugin — stake LP NFTs into MasterChefV3, harvest CAKE rewards, collect swap fees. Trigger phrases: stake LP NFT, farm CAKE, collect fees, unfarm, PancakeSwap farming.",
       "author": {
         "name": "skylavis-sky",
@@ -1756,7 +1756,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "pancakeswap-clmm-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/pancakeswap-clmm-plugin@0.1.9"
+          "release_tag": "plugins/pancakeswap-clmm-plugin@0.1.10"
         }
       },
       "build": {
@@ -1786,7 +1786,7 @@
     },
     {
       "name": "pancakeswap-v2-plugin",
-      "version": "0.2.6",
+      "version": "0.2.7",
       "description": "Swap tokens and manage liquidity on PancakeSwap V2 (xyk AMM) on BSC, Base, and Arbitrum. Triggers: swap pancakeswap v2, add/remove liquidity pancake, pcs v2 quote, check pancake pair.",
       "author": {
         "name": "skylavis-sky",
@@ -1817,7 +1817,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "pancakeswap-v2-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/pancakeswap-v2-plugin@0.2.6"
+          "release_tag": "plugins/pancakeswap-v2-plugin@0.2.7"
         }
       },
       "build": {
@@ -1845,7 +1845,7 @@
     },
     {
       "name": "pancakeswap-v3-plugin",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "description": "Swap tokens and manage concentrated liquidity on PancakeSwap V3 on BNB Chain, Base, and Arbitrum",
       "author": {
         "name": "GeoGu360",
@@ -1873,7 +1873,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "pancakeswap-v3-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/pancakeswap-v3-plugin@1.0.6"
+          "release_tag": "plugins/pancakeswap-v3-plugin@1.0.7"
         }
       },
       "build": {
@@ -1906,7 +1906,7 @@
     },
     {
       "name": "pendle-plugin",
-      "version": "0.2.9",
+      "version": "0.2.10",
       "description": "Pendle Finance yield tokenization plugin — buy/sell PT & YT, add/remove liquidity, mint/redeem PT+YT pairs across Ethereum, Arbitrum, BSC, and Base",
       "author": {
         "name": "skylavis-sky",
@@ -1932,7 +1932,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "pendle-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/pendle-plugin@0.2.9"
+          "release_tag": "plugins/pendle-plugin@0.2.10"
         }
       },
       "build": {
@@ -1963,7 +1963,7 @@
     },
     {
       "name": "polymarket-plugin",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "description": "Trade prediction markets on Polymarket - buy and sell YES/NO outcome tokens on Polygon",
       "author": {
         "name": "skylavis-sky",
@@ -1990,7 +1990,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "polymarket-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/polymarket-plugin@0.7.1"
+          "release_tag": "plugins/polymarket-plugin@0.7.2"
         }
       },
       "build": {
@@ -2032,7 +2032,7 @@
     },
     {
       "name": "puffer-plugin",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Puffer Finance liquid restaking on Ethereum - stake ETH for pufETH (ERC-4626 nLRT), choose 1-step instant exit (1% fee) or 2-step queued (~14d, no fee), check positions and rate",
       "author": {
         "name": "GeoGu360",
@@ -2060,7 +2060,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "puffer-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/puffer-plugin@0.1.1"
+          "release_tag": "plugins/puffer-plugin@0.1.2"
         }
       },
       "build": {
@@ -2089,7 +2089,7 @@
     },
     {
       "name": "pump-fun-plugin",
-      "version": "0.1.9",
+      "version": "0.1.10",
       "description": "Buy and sell tokens on pump.fun bonding curves on Solana mainnet",
       "author": {
         "name": "skylavis-sky",
@@ -2115,7 +2115,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "pump-fun-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/pump-fun-plugin@0.1.9"
+          "release_tag": "plugins/pump-fun-plugin@0.1.10"
         }
       },
       "build": {
@@ -2143,7 +2143,7 @@
     },
     {
       "name": "quickswap-plugin",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "description": "Swap tokens on QuickSwap V3 (Algebra CLMM) on Polygon — with price quotes and pool discovery",
       "author": {
         "name": "skylavis-sky",
@@ -2169,7 +2169,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "quickswap-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/quickswap-plugin@0.1.2"
+          "release_tag": "plugins/quickswap-plugin@0.1.3"
         }
       },
       "build": {
@@ -2190,7 +2190,7 @@
     },
     {
       "name": "raydium-plugin",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "description": "Raydium AMM plugin for token swaps, price queries, and pool info on Solana mainnet. Trigger phrases: swap on raydium, raydium swap, raydium price, raydium pool, get swap quote raydium, raydium dex, swap solana raydium.",
       "author": {
         "name": "skylavis-sky",
@@ -2216,7 +2216,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "raydium-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/raydium-plugin@0.2.2"
+          "release_tag": "plugins/raydium-plugin@0.2.3"
         }
       },
       "build": {
@@ -2245,7 +2245,7 @@
     },
     {
       "name": "relay-plugin",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Fast cross-chain transfers using Relay Protocol's intent-based bridge",
       "author": {
         "name": "skylavis-sky",
@@ -2271,7 +2271,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "relay-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/relay-plugin@0.1.1"
+          "release_tag": "plugins/relay-plugin@0.1.2"
         }
       },
       "build": {
@@ -2298,7 +2298,7 @@
     },
     {
       "name": "rootdata-crypto-plugin",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "RootData is a leading Web3 data platform covering crypto projects, investors, funding data, and personnel movements. This skill is the OKX-dedicated integration, isolated from the standard RootData skill with its own API key namespace and endpoints.",
       "author": {
         "name": "rootdata",
@@ -2328,7 +2328,7 @@
     },
     {
       "name": "rwa-alpha",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "RWA Alpha — Real World Asset intelligence trading. Macro event detection + Polymarket confirmation + on-chain price action → auto-trade tokenized treasury/gold/yield/governance tokens via OKX DEX. Three modes: Yield Optimizer / Macro Trader / Full Alpha. Multi-chain Ethereum + Solana.",
       "author": {
         "name": "VibeCodeDaddy",
@@ -2376,7 +2376,7 @@
     },
     {
       "name": "smart-money-signal-copy-trade",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Smart Money Signal Copy Trade v1.0 — Smart money signal tracker with cost-aware TP, 15-check safety, 7-layer exit system",
       "author": {
         "name": "yz06276",
@@ -2412,7 +2412,7 @@
     },
     {
       "name": "sorin-skill",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "Answer DeFi questions about tokens, pools, chains, protocols, and projects using Sahara's Sorin DeFi AI Services Gateway",
       "author": {
         "name": "Sahara AI",
@@ -2453,7 +2453,7 @@
     },
     {
       "name": "spark-savings-plugin",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Spark Savings - earn Sky Savings Rate (SSR) on USDS or DAI via the sUSDS yield-bearing vault. Supports deposit, withdraw, balance, APY queries on Ethereum (ERC-4626) and Base/Arbitrum (Spark PSM).",
       "author": {
         "name": "GeoGu360",
@@ -2481,7 +2481,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "spark-savings-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/spark-savings-plugin@0.1.1"
+          "release_tag": "plugins/spark-savings-plugin@0.1.2"
         }
       },
       "build": {
@@ -2511,7 +2511,7 @@
     },
     {
       "name": "sparklend-plugin",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "SparkLend lending and borrowing on Ethereum Mainnet — supply, withdraw, borrow, repay, positions, health factor, reserves.",
       "author": {
         "name": "skylavis-sky",
@@ -2537,7 +2537,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "sparklend-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/sparklend-plugin@0.1.1"
+          "release_tag": "plugins/sparklend-plugin@0.1.2"
         }
       },
       "build": {
@@ -2564,7 +2564,7 @@
     },
     {
       "name": "stablecoin-chain-explorer",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Explore stablecoin TVL and yield opportunities by blockchain. Compare cross-chain yields on Ethereum, BSC, Arbitrum, Base, Polygon, Optimism, Solana, and more.",
       "author": {
         "name": "Barker",
@@ -2605,7 +2605,7 @@
     },
     {
       "name": "stablecoin-depeg-monitor",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Stablecoin peg stability monitoring and historical depeg database. Covers real-time market stress signals and past incidents for USDT, USDC, DAI, USDe, FDUSD, and more.",
       "author": {
         "name": "Barker",
@@ -2643,7 +2643,7 @@
     },
     {
       "name": "stablecoin-market-brief",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Real-time stablecoin market overview - total market cap, yield-bearing cap, asset and chain distribution, plus market-wide APY versus US Treasury benchmark.",
       "author": {
         "name": "Barker",
@@ -2682,7 +2682,7 @@
     },
     {
       "name": "stablecoin-risk-check",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Stablecoin safety and risk assessment - depeg history, reserve composition, audit status, and regulatory exposure for USDT, USDC, DAI, USDe, and other major stablecoins.",
       "author": {
         "name": "Barker",
@@ -2720,7 +2720,7 @@
     },
     {
       "name": "stablecoin-yield-radar",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Real-time stablecoin yield APY rankings across 500+ DeFi protocols and 20+ CEX. Returns ranked APY, TVL, protocol, chain, and asset for USDT, USDC, DAI, USDe, and more.",
       "author": {
         "name": "Barker",
@@ -2759,7 +2759,7 @@
     },
     {
       "name": "stablecoin-yield-vs-tradfi",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Compare stablecoin DeFi and CEX yields against TradFi benchmarks - bank savings, money market funds, and US Treasury bills. Real-time crypto yields plus TradFi rates.",
       "author": {
         "name": "Barker",
@@ -2796,7 +2796,7 @@
     },
     {
       "name": "starter-coach",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Starter Coach V2 — conversational 6-step skill that guides users to build their own automated DEX spot-trading bot on OKX DEX. Onboard → Profile → Build Strategy → Paper Trade → Go Live. Uses OnchainOS CLI for all on-chain data and execution. No freeform trading code — emits validated JSON strategy specs.",
       "author": {
         "name": "VibeCodeDaddy",
@@ -2838,7 +2838,7 @@
     },
     {
       "name": "sushiswap-v3-plugin",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "description": "Swap tokens and manage concentrated liquidity positions on SushiSwap V3 across Ethereum, Arbitrum, Base, Polygon, and Optimism",
       "author": {
         "name": "skylavis-sky",
@@ -2865,7 +2865,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "sushiswap-v3-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/sushiswap-v3-plugin@0.1.2"
+          "release_tag": "plugins/sushiswap-v3-plugin@0.1.3"
         }
       },
       "build": {
@@ -2897,7 +2897,7 @@
     },
     {
       "name": "top-rank-tokens-sniper",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Top Rank Tokens Sniper v1.0 — OKX ranking leaderboard sniper with momentum scoring, 3-level safety, 6-layer exit system",
       "author": {
         "name": "yz06276",
@@ -2933,7 +2933,7 @@
     },
     {
       "name": "uniswap-ai",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "description": "AI-powered Uniswap developer tools: trading, hooks, drivers, and on-chain analysis across V2/V3/V4",
       "author": {
         "name": "Uniswap",
@@ -2972,7 +2972,7 @@
     },
     {
       "name": "velodrome-v2-plugin",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "description": "Swap tokens and manage classic AMM (volatile/stable) LP positions on Velodrome V2 on Optimism",
       "author": {
         "name": "GeoGu360",
@@ -3000,7 +3000,7 @@
           "repo": "okx/plugin-store",
           "asset_pattern": "velodrome-v2-plugin-{target}",
           "checksums_asset": "checksums.txt",
-          "release_tag": "plugins/velodrome-v2-plugin@0.1.4"
+          "release_tag": "plugins/velodrome-v2-plugin@0.1.5"
         }
       },
       "build": {
@@ -3026,7 +3026,7 @@
     },
     {
       "name": "wallet-tracker-mcap",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Wallet copy-trade bot -- monitors target Solana wallets and auto-mirrors meme token buys/sells with MC target gating, tiered TP, trailing stop, and 4-tier risk grading",
       "author": {
         "name": "victorlee",
@@ -3066,7 +3066,7 @@
     },
     {
       "name": "yield-strategy-advisor",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Stablecoin yield strategy recommendations by risk tolerance, capital size, and chain preference. Suggests diversified allocations across 500+ DeFi protocols and 20+ CEX.",
       "author": {
         "name": "Barker",

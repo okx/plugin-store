@@ -1,6 +1,6 @@
 ---
 name: sparklend-plugin
-version: "0.1.1"
+version: "0.1.2"
 description: SparkLend lending and borrowing on Ethereum Mainnet via OnchaionOS
 author: skylavis-sky
 tags:
@@ -27,7 +27,7 @@ chains:
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/sparklend-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.1.1"
+LOCAL_VER="0.1.2"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -144,12 +144,12 @@ mkdir -p ~/.local/bin
 # .github/workflows/plugin-publish.yml which uploads `checksums.txt`
 # alongside the 9 platform binaries under each release tag.
 BIN_TMP=$(mktemp -d)
-RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/sparklend-plugin@0.1.1"
+RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/sparklend-plugin@0.1.2"
 curl -fsSL "${RELEASE_BASE}/sparklend-plugin-${TARGET}${EXT}" -o "$BIN_TMP/sparklend-plugin${EXT}" || {
   echo "ERROR: failed to download sparklend-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 curl -fsSL "${RELEASE_BASE}/checksums.txt" -o "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for sparklend-plugin@0.1.1" >&2
+  echo "ERROR: failed to download checksums.txt for sparklend-plugin@0.1.2" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="sparklend-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -173,7 +173,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/sparklend-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.1.1" > "$HOME/.plugin-store/managed/sparklend-plugin"
+echo "0.1.2" > "$HOME/.plugin-store/managed/sparklend-plugin"
 ```
 
 ---
@@ -187,7 +187,7 @@ SparkLend is an Aave V3 fork governed by Sky Protocol (formerly MakerDAO). It of
 
 ```bash
 # Verify sparklend-plugin is installed
-sparklend-plugin --version   # Expected: sparklend-plugin 0.1.1
+sparklend-plugin --version   # Expected: sparklend-plugin 0.1.2
 
 # Verify onchainos is authenticated
 onchainos wallet addresses --chain 1
@@ -478,7 +478,7 @@ sparklend-plugin reserves --asset 0x6B175474E89094C44Da98b954EedeAC495271d0F
 ## Install
 
 ```bash
-LOCAL_VER="0.1.1"
+LOCAL_VER="0.1.2"
 BINARY_URL="https://github.com/skylavis-sky/plugin-store/releases/download/sparklend-plugin@${LOCAL_VER}/sparklend-plugin-linux-amd64"
 curl -fsSL "$BINARY_URL" -o sparklend-plugin && chmod +x sparklend-plugin && mv sparklend-plugin ~/.local/bin/sparklend-plugin
 sparklend-plugin --version

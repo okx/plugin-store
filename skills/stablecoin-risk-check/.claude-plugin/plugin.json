@@ -1,6 +1,6 @@
 {
   "name": "stablecoin-risk-check",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Stablecoin safety and risk assessment - depeg history, reserve composition, audit status, and regulatory exposure for USDT, USDC, DAI, USDe, and other major stablecoins.",
   "author": {
     "name": "Barker",

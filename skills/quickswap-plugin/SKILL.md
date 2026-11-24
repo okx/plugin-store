@@ -1,6 +1,6 @@
 ---
 name: QuickSwap V3 DEX
-version: "0.1.2"
+version: "0.1.3"
 description: Swap tokens on QuickSwap V3 (Algebra Protocol CLMM) on Polygon
 author: skylavis-sky
 tags:
@@ -28,7 +28,7 @@ chains:
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/quickswap-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.1.2"
+LOCAL_VER="0.1.3"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -126,7 +126,7 @@ Before using this plugin, verify both dependencies are working:
 ```bash
 # 1. Verify plugin binary
 quickswap-plugin --version
-# Expected: quickswap-plugin 0.1.2
+# Expected: quickswap-plugin 0.1.3
 
 # 2. Verify onchainos wallet is configured for Polygon
 onchainos wallet addresses --chain 137
@@ -357,7 +357,7 @@ quickswap-plugin pools --limit 5
 ## Install
 
 ```bash
-LOCAL_VER="0.1.2"
+LOCAL_VER="0.1.3"
 curl -L "https://github.com/skylavis-sky/plugin-store/releases/download/quickswap-plugin-v${LOCAL_VER}/quickswap-plugin-linux-x86_64" \
   -o ~/.local/bin/quickswap-plugin && chmod +x ~/.local/bin/quickswap-plugin
 
@@ -367,7 +367,7 @@ quickswap-plugin --version
 
 For macOS (Apple Silicon):
 ```bash
-LOCAL_VER="0.1.2"
+LOCAL_VER="0.1.3"
 curl -L "https://github.com/skylavis-sky/plugin-store/releases/download/quickswap-plugin-v${LOCAL_VER}/quickswap-plugin-macos-arm64" \
   -o ~/.local/bin/quickswap-plugin && chmod +x ~/.local/bin/quickswap-plugin
 ```

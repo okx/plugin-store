@@ -10,7 +10,7 @@ description: >
   leaderboard sniper, top N sniper, 榜单狙击手, or start ranking sniper.
   Run file: ranking_sniper.py (includes Web Dashboard http://localhost:3244)
 
-version: 1.0.0
+version: 1.0.1
 updated: 2026-03-26
 ---
 
@@ -29,7 +29,7 @@ updated: 2026-03-26
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/top-rank-tokens-sniper"
 CACHE_MAX=3600
-LOCAL_VER="1.0.0"
+LOCAL_VER="1.0.1"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then

@@ -1,6 +1,6 @@
 ---
 name: stablecoin-yield-vs-tradfi
-version: 0.1.1
+version: 0.1.2
 description: >
   Compare stablecoin DeFi/CEX yields against traditional finance: bank savings, money market funds,
   and US Treasury bills. Uses Barker's real-time yield data alongside TradFi benchmarks.
@@ -26,7 +26,7 @@ author: barker
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/stablecoin-yield-vs-tradfi"
 CACHE_MAX=3600
-LOCAL_VER="0.1.1"
+LOCAL_VER="0.1.2"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then

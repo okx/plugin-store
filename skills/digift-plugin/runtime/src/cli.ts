@@ -646,7 +646,7 @@ async function main() {
     process.exit(0);
   }
   if (args.includes("--version") || args.includes("-V")) {
-    console.log("1.0.0");
+    console.log("1.0.2");
     return;
   }
 

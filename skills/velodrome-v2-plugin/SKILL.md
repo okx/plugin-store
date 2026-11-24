@@ -1,7 +1,7 @@
 ---
 name: velodrome-v2-plugin
 description: Swap tokens and manage classic AMM (volatile/stable) LP positions on Velodrome V2 on Optimism (chain 10). Supports swap, quote, pools, positions, add-liquidity, remove-liquidity, claim-rewards.
-version: "0.1.4"
+version: "0.1.5"
 author: GeoGu360
 tags:
   - dex
@@ -26,7 +26,7 @@ tags:
 # Check for skill updates (1-hour cache)
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/velodrome-v2-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.1.4"
+LOCAL_VER="0.1.5"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -138,12 +138,12 @@ mkdir -p ~/.local/bin
 
 # Download binary + checksums to a sandbox, verify SHA256 before installing.
 BIN_TMP=$(mktemp -d)
-RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/velodrome-v2-plugin@0.1.4"
+RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/velodrome-v2-plugin@0.1.5"
 curl -fsSL "${RELEASE_BASE}/velodrome-v2-plugin-${TARGET}${EXT}" -o "$BIN_TMP/velodrome-v2-plugin${EXT}" || {
   echo "ERROR: failed to download velodrome-v2-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 curl -fsSL "${RELEASE_BASE}/checksums.txt" -o "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for velodrome-v2-plugin@0.1.4" >&2
+  echo "ERROR: failed to download checksums.txt for velodrome-v2-plugin@0.1.5" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="velodrome-v2-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -167,7 +167,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/velodrome-v2-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.1.4" > "$HOME/.plugin-store/managed/velodrome-v2-plugin"
+echo "0.1.5" > "$HOME/.plugin-store/managed/velodrome-v2-plugin"
 ```
 
 ---

@@ -1,6 +1,6 @@
 ---
 name: stablecoin-depeg-monitor
-version: 0.1.1
+version: 0.1.2
 description: >
   Monitor stablecoin peg stability and review historical depeg events.
   Covers real-time market stress signals and past incidents for USDT, USDC, DAI, USDe, FDUSD, and more.
@@ -25,7 +25,7 @@ author: barker
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/stablecoin-depeg-monitor"
 CACHE_MAX=3600
-LOCAL_VER="0.1.1"
+LOCAL_VER="0.1.2"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then

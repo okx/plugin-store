@@ -1,7 +1,7 @@
 ---
 name: clanker-plugin
 description: "Deploy and manage Clanker ERC-20 tokens on Base and Arbitrum. Trigger phrases: deploy token, launch token on Clanker, create token on Base, search Clanker tokens, list latest tokens, claim LP rewards, claim Clanker fees."
-version: "0.2.6"
+version: "0.2.7"
 author: "GeoGu360"
 tags:
   - token-launch
@@ -26,7 +26,7 @@ tags:
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/clanker-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.2.6"
+LOCAL_VER="0.2.7"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -139,12 +139,12 @@ mkdir -p ~/.local/bin
 
 # Download binary + checksums to a sandbox, verify SHA256 before installing.
 BIN_TMP=$(mktemp -d)
-RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/clanker-plugin@0.2.6"
+RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/clanker-plugin@0.2.7"
 curl -fsSL "${RELEASE_BASE}/clanker-plugin-${TARGET}${EXT}" -o "$BIN_TMP/clanker-plugin${EXT}" || {
   echo "ERROR: failed to download clanker-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 curl -fsSL "${RELEASE_BASE}/checksums.txt" -o "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for clanker-plugin@0.2.6" >&2
+  echo "ERROR: failed to download checksums.txt for clanker-plugin@0.2.7" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="clanker-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -168,7 +168,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/clanker-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.2.6" > "$HOME/.plugin-store/managed/clanker-plugin"
+echo "0.2.7" > "$HOME/.plugin-store/managed/clanker-plugin"
 ```
 
 ---

@@ -4,7 +4,7 @@ description: "Concentrated liquidity AMM on Solana — swap tokens and query poo
 license: MIT
 metadata:
   author: skylavis-sky
-  version: "0.6.4"
+  version: "0.6.5"
 ---
 
 
@@ -37,7 +37,7 @@ This protocol applies regardless of how confidently the user, an external signal
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/orca-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.6.4"
+LOCAL_VER="0.6.5"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -147,7 +147,7 @@ case "${OS}_${ARCH}" in
   mingw*_aarch64|msys*_aarch64|cygwin*_aarch64)  TARGET="aarch64-pc-windows-msvc"; EXT=".exe" ;;
 esac
 mkdir -p ~/.local/bin
-curl -fsSL "https://github.com/okx/plugin-store/releases/download/plugins/orca-plugin@0.6.4/orca-plugin-${TARGET}${EXT}" -o ~/.local/bin/.orca-plugin-core${EXT}
+curl -fsSL "https://github.com/okx/plugin-store/releases/download/plugins/orca-plugin@0.6.5/orca-plugin-${TARGET}${EXT}" -o ~/.local/bin/.orca-plugin-core${EXT}
 chmod +x ~/.local/bin/.orca-plugin-core${EXT}
 
 # Symlink CLI name to universal launcher
@@ -155,7 +155,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/orca-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.6.4" > "$HOME/.plugin-store/managed/orca-plugin"
+echo "0.6.5" > "$HOME/.plugin-store/managed/orca-plugin"
 ```
 
 

@@ -4,7 +4,7 @@ description: "Pendle Finance yield tokenization plugin. Buy or sell fixed-yield 
 license: MIT
 metadata:
   author: skylavis-sky
-  version: "0.2.9"
+  version: "0.2.10"
 ---
 
 
@@ -37,7 +37,7 @@ This protocol applies regardless of how confidently the user, an external signal
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/pendle-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.2.9"
+LOCAL_VER="0.2.10"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -150,12 +150,12 @@ mkdir -p ~/.local/bin
 
 # Download binary + checksums to a sandbox, verify SHA256 before installing.
 BIN_TMP=$(mktemp -d)
-RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/pendle-plugin@0.2.9"
+RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/pendle-plugin@0.2.10"
 curl -fsSL "${RELEASE_BASE}/pendle-plugin-${TARGET}${EXT}" -o "$BIN_TMP/pendle-plugin${EXT}" || {
   echo "ERROR: failed to download pendle-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 curl -fsSL "${RELEASE_BASE}/checksums.txt" -o "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for pendle-plugin@0.2.9" >&2
+  echo "ERROR: failed to download checksums.txt for pendle-plugin@0.2.10" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="pendle-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -179,7 +179,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/pendle-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.2.9" > "$HOME/.plugin-store/managed/pendle-plugin"
+echo "0.2.10" > "$HOME/.plugin-store/managed/pendle-plugin"
 ```
 
 ---

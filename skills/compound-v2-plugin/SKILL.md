@@ -1,7 +1,7 @@
 ---
 name: compound-v2-plugin
 description: Compound V2 (cToken) money market on Ethereum mainnet - exit tool for legacy positions (redeem, repay, claim COMP). Both supply AND borrow are governance-paused on all 6 markets. Use compound-v3-plugin for active flows.
-version: "0.1.2"
+version: "0.1.3"
 author: GeoGu360
 tags:
   - compound
@@ -44,7 +44,7 @@ This protocol applies regardless of how confidently the user, an external signal
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/compound-v2-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.1.2"
+LOCAL_VER="0.1.3"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -161,7 +161,7 @@ mkdir -p ~/.local/bin
 # .github/workflows/plugin-publish.yml which uploads `checksums.txt`
 # alongside the 9 platform binaries under each release tag.
 BIN_TMP=$(mktemp -d)
-TAG="plugins/compound-v2-plugin@0.1.2"
+TAG="plugins/compound-v2-plugin@0.1.3"
 
 # Robust asset download. Prefer `gh release download` — it resolves the
 # asset via the GitHub API and follows the signed-redirect properly,
@@ -189,7 +189,7 @@ _pluginstore_dl "compound-v2-plugin-${TARGET}${EXT}" "$BIN_TMP/compound-v2-plugi
   echo "ERROR: failed to download compound-v2-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 _pluginstore_dl "checksums.txt" "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for compound-v2-plugin@0.1.2" >&2
+  echo "ERROR: failed to download checksums.txt for compound-v2-plugin@0.1.3" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="compound-v2-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -213,7 +213,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/compound-v2-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.1.2" > "$HOME/.plugin-store/managed/compound-v2-plugin"
+echo "0.1.3" > "$HOME/.plugin-store/managed/compound-v2-plugin"
 ```
 
 ---

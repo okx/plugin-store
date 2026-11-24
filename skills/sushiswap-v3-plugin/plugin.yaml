@@ -1,6 +1,6 @@
 schema_version: 1
 name: sushiswap-v3-plugin
-version: "0.1.2"
+version: "0.1.3"
 description: "Swap tokens and manage concentrated liquidity positions on SushiSwap V3 across Ethereum, Arbitrum, Base, Polygon, and Optimism"
 author:
   name: skylavis-sky

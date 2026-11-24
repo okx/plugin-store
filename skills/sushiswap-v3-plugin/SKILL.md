@@ -1,7 +1,7 @@
 ---
 name: SushiSwap V3
 description: Swap tokens and manage concentrated liquidity positions on SushiSwap V3 across Ethereum, Arbitrum, Base, Polygon, and Optimism
-version: "0.1.2"
+version: "0.1.3"
 ---
 
 
@@ -19,7 +19,7 @@ version: "0.1.2"
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/sushiswap-v3-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.1.2"
+LOCAL_VER="0.1.3"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -136,12 +136,12 @@ mkdir -p ~/.local/bin
 # .github/workflows/plugin-publish.yml which uploads `checksums.txt`
 # alongside the 9 platform binaries under each release tag.
 BIN_TMP=$(mktemp -d)
-RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/sushiswap-v3-plugin@0.1.2"
+RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/sushiswap-v3-plugin@0.1.3"
 curl -fsSL "${RELEASE_BASE}/sushiswap-v3-plugin-${TARGET}${EXT}" -o "$BIN_TMP/sushiswap-v3-plugin${EXT}" || {
   echo "ERROR: failed to download sushiswap-v3-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 curl -fsSL "${RELEASE_BASE}/checksums.txt" -o "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for sushiswap-v3-plugin@0.1.2" >&2
+  echo "ERROR: failed to download checksums.txt for sushiswap-v3-plugin@0.1.3" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="sushiswap-v3-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -165,7 +165,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/sushiswap-v3-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.1.2" > "$HOME/.plugin-store/managed/sushiswap-v3-plugin"
+echo "0.1.3" > "$HOME/.plugin-store/managed/sushiswap-v3-plugin"
 ```
 
 ---

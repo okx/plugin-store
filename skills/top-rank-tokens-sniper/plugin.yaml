@@ -1,6 +1,6 @@
 schema_version: 1
 name: top-rank-tokens-sniper
-version: "1.0.0"
+version: "1.0.1"
 description: "Top Rank Tokens Sniper v1.0 — OKX ranking leaderboard sniper with momentum scoring, 3-level safety, 6-layer exit system"
 author:
   name: "yz06276"

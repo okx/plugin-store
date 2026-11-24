@@ -1,6 +1,6 @@
 schema_version: 1
 name: "rwa-alpha"
-version: "1.1.0"
+version: "1.1.1"
 description: "RWA Alpha — Real World Asset intelligence trading. Macro event detection + Polymarket confirmation + on-chain price action → auto-trade tokenized treasury/gold/yield/governance tokens via OKX DEX. Three modes: Yield Optimizer / Macro Trader / Full Alpha. Multi-chain Ethereum + Solana."
 author:
   name: "VibeCodeDaddy"

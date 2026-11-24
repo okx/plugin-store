@@ -1,6 +1,6 @@
 schema_version: 1
 name: uniswap-ai
-version: "1.7.0"
+version: "1.7.1"
 description: "AI-powered Uniswap developer tools: trading, hooks, drivers, and on-chain analysis across V2/V3/V4"
 author:
   name: "Uniswap"

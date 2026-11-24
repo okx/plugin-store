@@ -1,7 +1,7 @@
 ---
 name: compound-v3-plugin
 description: "Compound V3 (Comet) lending plugin: supply collateral, borrow/repay the base asset, and claim COMP rewards. Trigger phrases: compound supply, compound borrow, compound repay, compound withdraw, compound rewards, compound position, compound market."
-version: "0.2.8"
+version: "0.2.9"
 author: "skylavis-sky"
 tags:
   - lending
@@ -24,7 +24,7 @@ tags:
 # Check for skill updates (1-hour cache)
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/compound-v3-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.2.8"
+LOCAL_VER="0.2.9"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -136,12 +136,12 @@ mkdir -p ~/.local/bin
 
 # Download binary + checksums to a sandbox, verify SHA256 before installing.
 BIN_TMP=$(mktemp -d)
-RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/compound-v3-plugin@0.2.8"
+RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/compound-v3-plugin@0.2.9"
 curl -fsSL "${RELEASE_BASE}/compound-v3-plugin-${TARGET}${EXT}" -o "$BIN_TMP/compound-v3-plugin${EXT}" || {
   echo "ERROR: failed to download compound-v3-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 curl -fsSL "${RELEASE_BASE}/checksums.txt" -o "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for compound-v3-plugin@0.2.8" >&2
+  echo "ERROR: failed to download checksums.txt for compound-v3-plugin@0.2.9" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="compound-v3-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -165,7 +165,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/compound-v3-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.2.8" > "$HOME/.plugin-store/managed/compound-v3-plugin"
+echo "0.2.9" > "$HOME/.plugin-store/managed/compound-v3-plugin"
 ```
 
 ---

@@ -8,7 +8,7 @@ description: >
   or wants to automatically buy/sell based on smart money signals.
   Runtime file: bot.py (includes Web Dashboard http://localhost:3248)
   Config file: config.py (hot-reload)
-version: 1.0.0
+version: 1.0.1
 updated: 2026-03-26
 ---
 
@@ -27,7 +27,7 @@ updated: 2026-03-26
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/smart-money-signal-copy-trade"
 CACHE_MAX=3600
-LOCAL_VER="1.0.0"
+LOCAL_VER="1.0.1"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then

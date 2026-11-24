@@ -1,6 +1,6 @@
 schema_version: 1
 name: quickswap-plugin
-version: "0.1.2"
+version: "0.1.3"
 description: "Swap tokens on QuickSwap V3 (Algebra CLMM) on Polygon — with price quotes and pool discovery"
 author:
   name: skylavis-sky

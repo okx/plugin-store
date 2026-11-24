@@ -1,6 +1,6 @@
 {
   "name": "stablecoin-chain-explorer",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Explore stablecoin TVL and yield opportunities by blockchain. Compare cross-chain yields on Ethereum, BSC, Arbitrum, Base, Polygon, Optimism, Solana, and more.",
   "author": {
     "name": "Barker",

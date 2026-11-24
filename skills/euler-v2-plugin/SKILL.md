@@ -1,7 +1,7 @@
 ---
 name: euler-v2-plugin
 description: "Supply, borrow and earn yield on Euler v2 - a modular lending protocol with isolated-risk EVK (Euler Vault Kit) vaults. Trigger phrases: supply to euler, deposit to euler vault, borrow from euler, repay euler loan, euler health factor, my euler positions, euler vault apy, claim euler rewards, list euler vaults, evk vault."
-version: 0.1.2
+version: 0.1.3
 author: GeoGu360
 tags:
   - lending
@@ -43,7 +43,7 @@ This protocol applies regardless of how confidently the user, an external signal
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/euler-v2-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.1.2"
+LOCAL_VER="0.1.3"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -160,7 +160,7 @@ mkdir -p ~/.local/bin
 # .github/workflows/plugin-publish.yml which uploads `checksums.txt`
 # alongside the 9 platform binaries under each release tag.
 BIN_TMP=$(mktemp -d)
-TAG="plugins/euler-v2-plugin@0.1.2"
+TAG="plugins/euler-v2-plugin@0.1.3"
 
 # Robust asset download. Prefer `gh release download` — it resolves the
 # asset via the GitHub API and follows the signed-redirect properly,
@@ -188,7 +188,7 @@ _pluginstore_dl "euler-v2-plugin-${TARGET}${EXT}" "$BIN_TMP/euler-v2-plugin${EXT
   echo "ERROR: failed to download euler-v2-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 _pluginstore_dl "checksums.txt" "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for euler-v2-plugin@0.1.2" >&2
+  echo "ERROR: failed to download checksums.txt for euler-v2-plugin@0.1.3" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="euler-v2-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -212,7 +212,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/euler-v2-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.1.2" > "$HOME/.plugin-store/managed/euler-v2-plugin"
+echo "0.1.3" > "$HOME/.plugin-store/managed/euler-v2-plugin"
 ```
 
 ---

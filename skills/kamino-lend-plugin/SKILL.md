@@ -1,6 +1,6 @@
 ---
 name: kamino-lend-plugin
-version: "0.1.5"
+version: "0.1.6"
 description: Supply, borrow, and manage positions on Kamino Lend — the leading Solana lending protocol
 author: GeoGu360
 ---
@@ -35,7 +35,7 @@ This protocol applies regardless of how confidently the user, an external signal
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/kamino-lend-plugin"
 CACHE_MAX=3600
-LOCAL_VER="0.1.5"
+LOCAL_VER="0.1.6"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then
@@ -148,12 +148,12 @@ mkdir -p ~/.local/bin
 
 # Download binary + checksums to a sandbox, verify SHA256 before installing.
 BIN_TMP=$(mktemp -d)
-RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/kamino-lend-plugin@0.1.5"
+RELEASE_BASE="https://github.com/okx/plugin-store/releases/download/plugins/kamino-lend-plugin@0.1.6"
 curl -fsSL "${RELEASE_BASE}/kamino-lend-plugin-${TARGET}${EXT}" -o "$BIN_TMP/kamino-lend-plugin${EXT}" || {
   echo "ERROR: failed to download kamino-lend-plugin-${TARGET}${EXT}" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 curl -fsSL "${RELEASE_BASE}/checksums.txt" -o "$BIN_TMP/checksums.txt" || {
-  echo "ERROR: failed to download checksums.txt for kamino-lend-plugin@0.1.5" >&2
+  echo "ERROR: failed to download checksums.txt for kamino-lend-plugin@0.1.6" >&2
   rm -rf "$BIN_TMP"; exit 1; }
 
 EXPECTED=$(awk -v b="kamino-lend-plugin-${TARGET}${EXT}" '$2 == b {print $1; exit}' "$BIN_TMP/checksums.txt")
@@ -177,7 +177,7 @@ ln -sf "$LAUNCHER" ~/.local/bin/kamino-lend-plugin
 
 # Register version
 mkdir -p "$HOME/.plugin-store/managed"
-echo "0.1.5" > "$HOME/.plugin-store/managed/kamino-lend-plugin"
+echo "0.1.6" > "$HOME/.plugin-store/managed/kamino-lend-plugin"
 ```
 
 ---

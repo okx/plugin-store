@@ -1,6 +1,6 @@
 schema_version: 1
 name: smart-money-signal-copy-trade
-version: "1.0.0"
+version: "1.0.1"
 description: "Smart Money Signal Copy Trade v1.0 — Smart money signal tracker with cost-aware TP, 15-check safety, 7-layer exit system"
 author:
   name: "yz06276"

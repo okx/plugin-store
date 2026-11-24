@@ -1,7 +1,7 @@
 {
   "name": "uniswap-ai",
   "description": "AI-powered Uniswap developer tools: trading, hooks, drivers, and on-chain analysis across V2/V3/V4",
-  "version": "1.7.0",
+  "version": "1.7.1",
   "author": {
     "name": "Uniswap",
     "github": "Uniswap"

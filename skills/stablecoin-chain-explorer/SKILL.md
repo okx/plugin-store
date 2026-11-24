@@ -1,6 +1,6 @@
 ---
 name: stablecoin-chain-explorer
-version: 0.1.1
+version: 0.1.2
 description: >
   Explore stablecoin TVL distribution and yield opportunities by blockchain.
   Query which chains have the most stablecoins, compare cross-chain yields,
@@ -25,7 +25,7 @@ author: barker
 # It does NOT install anything; install requires user-confirmed `npx skills add` below.
 UPDATE_CACHE="$HOME/.plugin-store/update-cache/stablecoin-chain-explorer"
 CACHE_MAX=3600
-LOCAL_VER="0.1.1"
+LOCAL_VER="0.1.2"
 DO_CHECK=true
 
 if [ -f "$UPDATE_CACHE" ]; then

@@ -1,7 +1,7 @@
 {
   "name": "one-click-token-launch",
   "description": "One-click multi-launchpad token creation with bundled buy, IPFS metadata, MEV protection across 6 launchpads on Solana and BSC",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "victorlee",
     "github": "VibeCodeDaddy69"
