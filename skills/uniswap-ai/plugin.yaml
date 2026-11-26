@@ -19,5 +19,5 @@ tags:
   - multi-chain
 components:
   skill:
-    dir: skills/uniswap-ai
+    dir: .
 api_calls: []

@@ -8,5 +8,8 @@ author:
   email: partner@barker.money
 license: MIT
 category: dapp
+components:
+  skill:
+    dir: .
 api_calls:
   - api.barker.money
